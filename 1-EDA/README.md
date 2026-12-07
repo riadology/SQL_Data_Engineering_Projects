@@ -5,7 +5,7 @@
 *DuckDB was used for this Project linked directly through the Git terminal on VSCode where you can access to it directly using* `duckdb md:data_jobs`  
  [DuckDB Link Repo](https://github.com/duckdb/duckdb)
 
-![Project 1 Overview](./Images\1_1_Project1_EDA.png)
+![Project 1 Overview](../Images\1_1_Project1_EDA.png)
 
 An analytical SQL project exploring the data engineer job market through real-world job postings. **Built to showcase clean, maintainable SQL, query optimization, and translating business questions into actionable insights.**
 
